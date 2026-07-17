@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Anotações de treino</title>
+</head>
+<body>
+    <script>
+        if (localStorage.getItem('logado') !== 'true') {
+            window.location.href = 'login.html';
+        }
+    </script>
+    <header>
+        <button class="btn-sair" onclick="sair()">Sair</button>
+        <h1>Seus treinos</h1>
+    </header><!--header-->
+    <main>
+        <div class="center">
+            
+            <div class="dias segunda aparecer">
+                <h2>Segunda</h2>
+                <div class="adicionado"></div><!--adicionado-->
+                <button onclick="chamar()">Adicionar treino</button>
+            </div><!--dias-->
+
+            <div class="dias terca">
+                <h2>Terça</h2>
+                <div class="adicionado"></div><!--adicionado-->
+                <button onclick="chamar()">Adicionar treino</button>
+            </div><!--dias-->
+
+            <div class="dias quarta">
+                <h2>Quarta</h2>
+                <div class="adicionado"></div><!--adicionado-->
+                <button onclick="chamar()">Adicionar treino</button>
+            </div><!--dias-->
+
+            <div class="dias quinta">
+                <h2>Quinta</h2>
+                <div class="adicionado"></div><!--adicionado-->
+                <button onclick="chamar()">Adicionar treino</button>
+            </div><!--dias-->
+
+            <div class="dias sexta">
+                <h2>Sexta</h2>
+                <div class="adicionado"></div><!--adicionado-->
+                <button onclick="chamar()">Adicionar treino</button>
+            </div><!--dias-->
+            <div class="botao esquerdo"><button name="trocarEsquerdo" onclick="esquerdo()"><img src="img/icone-1.png" alt=""></button></div>
+            <div class="botao direito"><button name="trocarDireito" onclick="direito()"><img src="img/icone-1.png" alt=""></button></div>
+            
+            <div class="clear"></div>
+
+        </div>
+    </main><!--main-->
+    <div class="adicionando-background">
+        <div class="adicionar">
+            <h2>Adicione os exercicios</h2>
+            <div class="conteiner-erxecicio">
+                <div class="exercicio">
+                    <select name="selecione_treino" id="">
+                        <option value="treino">Supino reto</option>
+                        <option value="treino">Supino 45</option>
+                        <option value="treino">Supino declinado</option>
+                        <option value="treino">crossowver</option>
+                        <option value="treino">elevação lateral</option>
+                        <option value="treino">elevação frontal</option>
+                        <option value="treino">tricps na polia</option>
+                        <option value="treino">tricps inverso</option>
+                        <option value="treino">abdone inferior</option>
+                        <option value="treino">abdone superior</option>
+                        <option value="treino">trapezio</option>
+                        <option value="treino">Puxada Frontal (Pulley)</option>
+                        <option value="treino">Remada Curvada</option>
+                        <option value="treino">Remada Baixa</option>
+                        <option value="treino">Rosca direta</option>
+                        <option value="treino">Rosca scott</option>
+                        <option value="treino">Rosca inclinada</option>
+                        <option value="treino">Agachamento</option>
+                        <option value="treino">Leg 45</option>
+                        <option value="treino">Cadeira extensora</option>
+                        <option value="treino">Stiff</option>
+                        <option value="treino">Mesa flexora</option>
+                        <option value="treino">pantorilha sentado</option>
+                        <option value="treino">pantorilha em pé</option>
+                    </select><!--select-->
+                    <input type="number" name="repeticao" placeholder="repetição">
+                    <input type="number" name="peso" placeholder="peso">
+                    <button onclick="adicionarExercico()">+</button>
+                </div><!--exercicio-->
+                <div class="execicioAmais"></div>
+            </div><!--conteiner-erxecicio-->
+            <div class="finalizar_sair">
+                <input type="button" name="finalizar" id="" value="finalizar">
+                <input type="button" name="finalizar" id="" value="sair">
+            </div>
+        </div><!--adicionado-->
+    </div><!--adicionando-background-->
+    <script src="js/script.js"></script>
+</body>
+</html>

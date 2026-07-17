@@ -1,0 +1,323 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+html body{
+    height: 100%;
+    background-color: rgb(241, 241, 241);
+}
+h1{
+    color:rgba(112, 75, 75);
+    font-size: 150px;
+    text-shadow: 1px 1px 30px rgb(0, 0, 0,0.3);
+}
+main img{
+    width: 80px;
+}
+.adicionar h2{
+    font-size: 50px;
+    margin-bottom: 30px;
+}
+.adicionar select{
+    cursor: pointer;
+    border-collapse: collapse;
+    background-color: rgb(255, 255, 255);
+    border-radius: 10px;
+    width: 40%;
+    height: 50px;
+    padding-left: 20px;
+    font-weight: 800;
+}
+.adicionar input[type="number"]
+{
+    width: 90px;
+    height: 50px;
+    border-radius: 10px;
+    border: none;
+    text-align: center;
+    outline: none;
+}
+.exercicio button{
+    cursor: pointer;
+    width: 50px;
+    height: 50px;
+    border-radius: 10px;
+    border: none;
+}
+.adicionar input[type=button]{
+    color: white;
+    cursor: pointer;
+    margin-top: 10px;
+    font-size: 30px;
+    font-weight: 800;
+    width: 300px;
+    height: 70px;
+    border-radius: 10px;
+    border: none;
+    background:rgba(112, 75, 75);
+}
+.adicionar option{
+    font-weight: 800;
+}
+.conteiner-erxecicio{
+    height: 700px;
+    overflow: auto;
+}
+.adicionar{
+    color: rgb(37, 27, 27);
+    text-align: center;
+    border-radius: 10px;
+    margin: 20px auto;
+    width: 60%;
+    padding: 10px;
+    height: auto;
+    min-height: 500px;
+
+    background: rgba(247, 164, 164, 0.5);
+}
+.adicionando-background{
+    background: rgb(0, 0, 0, 0.9);
+    height: 100%;
+    width: 100%;
+    position:absolute;
+    top: 0;
+    left: 0;
+    display: none;
+}
+.clear{
+    clear: both;
+}
+.center{
+    width: 90%;
+    margin: 0 auto;
+}
+.botao{
+    float: left;
+    margin-top: 120px;
+    
+}
+.botao img{
+    cursor: pointer;
+}
+.esquerdo{
+    transform: rotateY(180deg);
+
+}
+.direito{
+    float: right;
+}
+.botao button{
+    border: none;
+    background: none;
+}
+header{
+    text-align: center;
+    width: 80%;
+    margin: 50px auto;
+    height: auto;
+    position: relative;
+}
+.btn-sair{
+    position: absolute;
+    top: 0;
+    right: 0;
+    background:rgba(112, 75, 75);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 10px 20px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+.btn-sair:hover{
+    background:rgb(175, 118, 118);;
+}
+main{
+    text-align: center;
+    width: 100%;
+    margin: 0 auto;
+    height: 100%;
+}
+.aparecer{
+    display: inline-block;
+}
+.dias.aparecer{
+    display: inline-block;
+}
+
+.dias{
+    color: rgba(112, 75, 75);
+    display: none;
+    text-align: center;
+    background: rgba(247, 164, 164, 0.5);
+    width: 80%;
+    min-height: 300px;
+    height: auto;
+    margin-right:25px;
+    margin: 20px;
+    border-radius: 5px 20px;
+    box-shadow: 10px 1px 90px rgba(2, 2, 2, 0.2);
+}
+.dias h2{
+    font-size: 50px;
+    
+}
+.dias button{
+    font-weight: 800;
+    color: rgb(34, 34, 34);
+    height: 50px;
+    width: 80%;
+    margin-top: 10px;
+    border: none;
+    border-radius: 10px;
+    padding: 10px;
+}
+.exercicio{
+    width: 100%;
+    margin-bottom: 10px;
+}
+.exercicio-salvo{
+    width: 90%;
+    color: black;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    margin: 10px auto;
+    background: rgb(255, 255, 255);
+    border-radius: 10px;
+    font-size: 20px;
+    text-align: center;
+}
+.exercicio-salvo-info{
+    text-align: center;
+    flex: 1;
+}
+.exercicio-salvo p{
+    margin: 3px 0;
+}
+.dias button{
+    background-color:rgba(112, 75, 75);;
+    color: white;
+    margin-bottom: 40px;
+}
+.btn-x{
+    cursor: pointer;
+    background: rgb(183, 0, 255);
+    border: none;
+    border-radius: 3px;
+    width: 120px !important;
+    height: 50px !important;
+    font-weight: bold;
+    font-size: 12px;
+    padding: 0;
+    align-items: center;
+    justify-content: center; 
+}
+.btn-x:hover{
+    background: rgb(220, 40, 40);
+}
+
+.login-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.login-box{
+    text-align: center;
+    background: rgb(14, 14, 14);
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 10px 1px 90px rgba(195, 0, 255, 0.5);
+}
+.login-box h2{
+    color: white;
+    font-size: 40px;
+    margin-bottom: 30px;
+}
+.login-box input{
+    display: block;
+    width: 300px;
+    height: 50px;
+    margin: 10px auto;
+    border: none;
+    border-radius: 10px;
+    padding-left: 20px;
+    font-size: 16px;
+    font-weight: 800;
+    outline: none;
+}
+.login-box button{
+    width: 300px;
+    height: 60px;
+    margin-top: 20px;
+    border: none;
+    border-radius: 10px;
+    background: rgb(183, 0, 255);
+    color: white;
+    font-size: 25px;
+    font-weight: 800;
+    cursor: pointer;
+}
+.login-box button:hover{
+    background: rgb(200, 30, 255);
+}
+.erro{
+    color: rgb(255, 60, 60);
+    font-size: 16px;
+    font-weight: bold;
+    height: 20px;
+    margin-top: 10px;
+}
+
+@media screen and (max-width:1128px) {
+    .botao img{
+        width: 100px;
+        margin: 0 20px;
+        padding: 0;
+
+    }
+    .esquerdo{
+        float: none;
+        display: inline-block;
+    }
+    .direito{
+        float: none;
+        display: inline-block;
+    }
+    .dias{
+        margin: 0;
+        width: 100%;
+    }
+    header h1{
+        font-size: 50px;
+    }
+    .adicionar{
+        margin-top: 15%;
+        width: 90%;
+        height: 800px;
+    }
+    .finalizar_sair{
+        margin-top: 0;
+        width: 100%;
+    }
+    .finalizar_sair input[type="button"]{
+        width: 40%;
+        display: inline-block;
+        margin: 0;
+    }
+    .conteiner-erxecicio{
+        background-color: rgb(0, 0, 0);
+        border-radius: 10px;
+        padding-top: 10px;
+        max-height: 500px;
+        margin-bottom: 10px;
+    }
+    .btn-sair{
+        top: -40px;
+        opacity: 0.7;
+    }
+}
